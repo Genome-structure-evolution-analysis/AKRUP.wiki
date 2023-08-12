@@ -15,6 +15,8 @@ AKRUP --help
 
 ## AKRUP Arguments:
 
+![AKRUP-Software](https://github.com/Genome-structure-evolution-analysis/AKRUP-example/blob/main/docfigures/AKRUP-Software%20route2-01.png)
+
 | Parameters |                        | Functions                                  |
 | ---------- | ---------------------- | ------------------------------------------ |
 | -h         | --help                 | Show this help message and exit            |
