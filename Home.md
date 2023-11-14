@@ -99,7 +99,7 @@ save_block_file = save block file (spec_spec.block.rr.txt)
 
 | Parameters      | Standards and instructions                                   |
 | --------------- | ------------------------------------------------------------ |
-| num_thread      | Type: **bool** \| Default: **false**<br>The first two columns of the blast result swap positions. |
+| num_thread      | Type: **int/auto** \| Default: **auto**<br>The first two columns of the blast result swap positions. |
 | lens_file1      | Type: **file**\| Default: **-**<br>lens file.                |
 | lens_file2      | Type: **file**\| Default: **-**<br>lens file.                |
 | gff_file1       | Type: **file**\| Default: **-**<br>gff file.                 |
